@@ -449,6 +449,10 @@ html, body {
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
+.noche-museos-toggle[hidden] {
+  display: none;
+}
+
 .noche-museos-toggle:hover {
   transform: translateY(-1px);
 }
